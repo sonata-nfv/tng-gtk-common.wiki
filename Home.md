@@ -4,5 +4,5 @@ This wiki holds the documentation of this [5GTANGO](http://5gtango.eu)/[SONATA](
 
 This ddocumentation is split into the following pages:
 
-# **[Design documentation](/design-documentation):** where design decisions are explained and compared;
-# **[Usage documentation](/usage-documentation):** where documenation on the usage perspective is gathered.
+1. **[Design documentation](/design-documentation):** where design decisions are explained and compared;
+1. **[Usage documentation](/usage-documentation):** where documenation on the usage perspective is gathered.
