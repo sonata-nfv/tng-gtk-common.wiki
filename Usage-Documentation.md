@@ -6,3 +6,4 @@ For your convenience, this page is just the entry point to the remaining usage d
 * [Packages management](packages-management);
 * [Services querying](services-querying);
 * [Functions querying](functions-querying);
+* [Other endpoints](other-endpoints);
