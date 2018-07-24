@@ -1,3 +1,6 @@
+This wiki page is part of the [usage documentation](usage-documentation) of the [`tng-gtk-common`](https://github.com/sonata-nfv/tng-gtk-common) module.
+
+# Context
 Packages constitute the unit for uploading information into the [Catalogue](http://github.com/sonata-nfv/tng-cat).
 
 You can get examples of packages [here (the good one)](https://github.com/sonata-nfv/tng-sdk-package/blob/master/misc/5gtango-ns-package-example.tgo) and [here (the malformed one)](https://github.com/sonata-nfv/tng-sdk-package/blob/master/misc/5gtango-ns-package-example-malformed.tgo).
@@ -24,7 +27,7 @@ $ curl -X POST :api_root/packages -F "package=@./5gtango-ns-package-example.tgo"
  * `HTTP` code `400` (`Bad Request`), if the file is not found, has the wrong `MEDIA` type, etc. 
   
 # Querying
-
+## On-boarding processes
 We may query the on-boarding process by issuing
 
 ```shell
@@ -37,6 +40,7 @@ Expected returned data is:
 * `HTTP` code `400` (`Bad Request`), if the `:package_processing_uuid` is mal-formed;
 * `HTTP` code `404` (`Not Found`), if the package processing is not found.
 
+## Many packages
 Querying all existing packages can be done using the following command (default values for `DEFAULT_PAGE_SIZE` and `DEFAULT_PAGE_NUMBER` mentioned above are used):
 
 ```shell
@@ -55,6 +59,7 @@ Expected returned data is:
 
 * `HTTP` code `200` (`Ok`) with an array of package's metadata in the body (`JSON` format), or an empty array (`[]`) if none is found according to the parameters passed;
 
+# A single package
 A specific package's metadata can be fetched using the following command:
 
 ```shell
@@ -91,7 +96,7 @@ Expected returned data is:
 * `HTTP` code `400` (`Bad Request`), if the `:package_uuid` or `:file_uuid` is mal-formed;
 * `HTTP` code `404` (`Not Found`), if the package or the file is not found.
 
-#### Deleting
+# Deleting
 
 We may delete an on-boarded package by issuing the following command:
 
