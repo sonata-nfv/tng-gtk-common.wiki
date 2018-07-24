@@ -1,4 +1,4 @@
-Welcome to the Usage Documentation wiki page of the [`tng-gtk-common`](https://github.com/sonata-nfv/tng-gtk-common repository.
+Welcome to the Usage Documentation wiki page of the [`tng-gtk-common`](https://github.com/sonata-nfv/tng-gtk-common) repository.
 
 This component's API is documented in a [Swagger 2.0 file](https://github.com/sonata-nfv/tng-gtk-common/blob/master/doc/swagger.json). The current version does not support any form of authentication, since it is supposed to work with the [API Gateway](https://github.com/sonata-nfv/tng-api-gtw/) component in fron of it.
 
