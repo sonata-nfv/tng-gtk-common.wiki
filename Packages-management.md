@@ -1,9 +1,11 @@
 This wiki page is part of the [usage documentation](usage-documentation) of the [`tng-gtk-common`](https://github.com/sonata-nfv/tng-gtk-common) module.
 
 # Context
-Packages constitute the unit for uploading information into the [Catalogue](http://github.com/sonata-nfv/tng-cat).
+Packages constitute the unit for uploading information into the [Catalogue](http://github.com/sonata-nfv/tng-cat). The package has to go through an un-packaging and validation process before being accepted, as shown in the next figure (Figure 5.4 from the [D2.2 Architecture Design](http://5gtango.eu/documents/D22_v1.pdf) project deliverable).
 
 <p align="center"><img src="https://github.com/sonata-nfv/tng-gtk-common/wiki/images/Figure_5.4_Package_on-boarding_pushed_into_the_service_platform.png" /></p>
+
+This package on-boarding is common to the V&V platform and to the SP. It is also a asynchronous process.
 
 You can get examples of packages [here (the good one)](https://github.com/sonata-nfv/tng-sdk-package/blob/master/misc/5gtango-ns-package-example.tgo) and [here (the malformed one)](https://github.com/sonata-nfv/tng-sdk-package/blob/master/misc/5gtango-ns-package-example-malformed.tgo).
 
@@ -21,7 +23,7 @@ On-boarding a package can be done by the following command:
 $ curl -X POST :api_root/packages -F "package=@./5gtango-ns-package-example.tgo"
 ```
 
- The `package` field is the only one that is mandatory, but there are a number of optional ones that you can check [here](https://github.com/sonata-nfv/tng-sdk-package).
+The `package` field is the only one that is mandatory, but there are a number of optional ones that you can check [here](https://github.com/sonata-nfv/tng-sdk-package).
  
  Expected returned data is:
 
