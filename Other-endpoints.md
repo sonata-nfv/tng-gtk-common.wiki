@@ -1,4 +1,4 @@
-This wiki page describes other endpoints provided by the component.
+This wiki page is part of the [usage documentation](usage-documentation) of the [`tng-gtk-common`](https://github.com/sonata-nfv/tng-gtk-common) module.
 
 # Root
 The root (`/`) endpoint of this component can be accessed to return the API it implements (still a WiP).
