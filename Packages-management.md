@@ -3,6 +3,8 @@ This wiki page is part of the [usage documentation](usage-documentation) of the 
 # Context
 Packages constitute the unit for uploading information into the [Catalogue](http://github.com/sonata-nfv/tng-cat).
 
+<p align="center"><img src="https://github.com/sonata-nfv/tng-gtk-common/wiki/images/Figure_5.4_Package_on-boarding_pushed_into_the_service_platform.png.png" /></p>
+
 You can get examples of packages [here (the good one)](https://github.com/sonata-nfv/tng-sdk-package/blob/master/misc/5gtango-ns-package-example.tgo) and [here (the malformed one)](https://github.com/sonata-nfv/tng-sdk-package/blob/master/misc/5gtango-ns-package-example-malformed.tgo).
 
 # On-boarding
