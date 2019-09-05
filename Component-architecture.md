@@ -2,8 +2,12 @@ This page summarises the architecture used for the Gatekeeper's common (between 
 
 The `tng-gtk-common` component diagram is the following:
 
-![...](images/gtk-common-component-architecture.png)
+![The `tng-gtk-common` component diagram](images/gtk-common-component-architecture.png)
 
+This diagram shows that:
+
+* the **REST API** of the component addresses a set of **controllers**;
+* these controllers use a set of **services**, which either use other services or the external (also a REST API) Catalogue.
 
 The [PlantText](https://www.planttext.com) source for this is:
 ```
