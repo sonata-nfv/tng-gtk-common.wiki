@@ -8,6 +8,7 @@ This diagram shows that:
 
 * the **REST API** of the component addresses a set of **controllers**;
 * these controllers use a set of **services**, which either use other services or the external (also a REST API) Catalogue;
+* the **upload packages** service in particular use the REST API provided by another external service, the **Unpackager**;
 * a common library is also used, providing caching, fetching and logging services.
 
 The [PlantText](https://www.planttext.com) source for this is:
@@ -41,6 +42,7 @@ package "tng-gtk-common" as TGC {
 U <- TGC
 P -> S
 UP ..> VPP : uses
+() Unpackager <.. UP : uses
 () Catalogue <.. S : uses
 
 @enduml
