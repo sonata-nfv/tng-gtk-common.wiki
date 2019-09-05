@@ -7,7 +7,8 @@ The `tng-gtk-common` component diagram is the following:
 This diagram shows that:
 
 * the **REST API** of the component addresses a set of **controllers**;
-* these controllers use a set of **services**, which either use other services or the external (also a REST API) Catalogue.
+* these controllers use a set of **services**, which either use other services or the external (also a REST API) Catalogue;
+* a common library is also used, providing caching, fetching and logging services.
 
 The [PlantText](https://www.planttext.com) source for this is:
 ```
