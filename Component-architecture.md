@@ -1,3 +1,3 @@
-This page summarises the architecture used for all the Gatekeeper's micro-services.
+This page summarises the architecture used for the Gatekeeper's common (between the Service and the Validation and Verification platforms) micro-services.
 
 # Context
