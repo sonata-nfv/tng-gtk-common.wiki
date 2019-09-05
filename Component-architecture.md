@@ -1,6 +1,8 @@
 This page summarises the architecture used for the Gatekeeper's common (between the Service and the Validation and Verification platforms) micro-services.
 
-# Context
+The `tng-gtk-common` component diagram is the following:
+
+![...](images/gtk-common-component-architecture.png)
 
 
 The [PlantText](https://www.planttext.com) source for this is:
