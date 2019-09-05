@@ -26,8 +26,8 @@ package "tng-gtk-common" as TGC {
     component "fetch NSD"
     component "fetch packages"
     component "fetch VMNFDs"
-    component "upload packages"
-    component "validate package parameters"
+    component "upload packages" as UP
+    component "validate package parameters" as VPP
     component "validate event parameters"
   }
 }
@@ -35,6 +35,8 @@ package "tng-gtk-common" as TGC {
 () "REST API" - C
 U <- TGC
 P -> S
+UP ..> VPP : uses
+() Catalogue <.. S : uses
 
 @enduml
 ```
